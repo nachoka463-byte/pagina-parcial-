@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Logística en Comercio Electrónico</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      transition: color 0.3s ease, background 0.3s ease;
+    }
+    header:hover {
+      background: #023e8a;
+      color: #ffd60a;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    h2 {
+      color: #0077b6;
+      text-align: center;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    h2:hover {
+      color: #ff6600;
+    }
+    h2::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 3px;
+      background: #ff6600;
+      left: 50%;
+      bottom: -5px;
+      transition: all 0.3s ease;
+    }
+    h2:hover::after {
+      width: 100%;
+      left: 0;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      max-width: 500px;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .card img:hover {
+      transform: scale(1.05);
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul li {
+      background: url('https://cdn-icons-png.flaticon.com/512/281/281760.png') no-repeat left center;
+      background-size: 20px;
+      padding-left: 30px;
+      margin: 8px 0;
+    }
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    @media (max-width: 600px) {
+      header {
+        font-size: 18px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      .card {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Logística en Comercio Electrónico
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>¿Qué es la Logística en el comercio electrónico?</h2>
+      <p>
+        La logística en el comercio electrónico es la gestión de los procesos para obtener, almacenar, empaquetar y entregar productos a los clientes finales que los compran online, desde que se realiza el pedido hasta su entrega e incluso devoluciones.
+      </p>
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Computador con datos de logística">
+    </div>
+
+    <div class="card">
+      <h2>Elementos Clave</h2>
+      <ul>
+        <li>Gestión de inventario</li>
+        <li>Almacenamiento y empaquetado</li>
+        <li>Transporte y distribución</li>
+        <li>Entregas rápidas y seguimiento</li>
+        <li>Atención al cliente y devoluciones</li>
+      </ul>
+      <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=800" alt="Laptop con datos de logística">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="Persona trabajando en computadora">
+    </div>
+
+    <div class="card">
+      <h2>¿Para qué sirve la logística en el comercio electrónico?</h2>
+      <p>
+        La logística en el comercio electrónico sirve para garantizar que los productos lleguen al cliente correcto, en el momento adecuado y en las mejores condiciones.
+      </p>
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Trabajo digital en computadora">
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Logística en electrónica IUB parcial
+  </footer>
+
+</body>
+</html>
